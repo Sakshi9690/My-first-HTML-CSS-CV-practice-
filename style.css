@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f0f2f5;
+}
+
+.resume-container {
+  display: flex;
+  max-width: 900px;
+  margin: 40px auto;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* Left Column */
+.left-column {
+  width: 30%;
+  background: #6a5acd;
+  color: #fff;
+  padding: 30px 20px;
+}
+
+.left-column h1 {
+  margin-top: 0;
+  font-size: 1.8rem;
+}
+
+.left-column .role {
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.left-column section {
+  margin-bottom: 30px;
+}
+
+.left-column h2 {
+  border-bottom: 1px solid #fff;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.left-column a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Right Column */
+.right-column {
+  width: 70%;
+  padding: 30px 40px;
+}
+
+.right-column h2 {
+  color: #6a5acd;
+  border-bottom: 2px solid #6a5acd;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.right-column p, .right-column li {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.right-column ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* Responsive */
+@media(max-width: 768px){
+  .resume-container {
+    flex-direction: column;
+  }
+  .left-column, .right-column {
+    width: 100%;
+  }
+}
